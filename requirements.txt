@@ -1,0 +1,4 @@
+# Core dependencies (CPU transcription)
+# Tested with Python 3.11 on Windows
+faster-whisper>=1.0.0,<2.0.0
+huggingface-hub>=0.20.0
